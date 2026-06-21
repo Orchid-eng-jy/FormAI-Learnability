@@ -1,0 +1,12 @@
+# Core (sparse baselines, ablation, reporting)
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# Optional: paper figure regeneration (not bundled in release)
+matplotlib>=3.7
+seaborn>=0.13
+
+# Optional: CodeBERT baseline (GPU recommended)
+torch>=2.0
+transformers>=4.36

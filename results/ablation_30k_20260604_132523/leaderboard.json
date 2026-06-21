@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "model": "tfidf_logreg",
+      "test_accuracy": 0.9746666666666667,
+      "test_macro_f1": 0.7670310258007259,
+      "test_weighted_f1": 0.971131958666275,
+      "train_seconds": 8.052515029907227,
+      "macro_f1_ci_low": 0.7178371146496878,
+      "macro_f1_ci_high": 0.8096790326821537,
+      "macro_f1_bootstrap_std": 0.023848941258726646
+    },
+    {
+      "model": "hashing_sgd",
+      "test_accuracy": 0.9797777777777777,
+      "test_macro_f1": 0.7348591319912491,
+      "test_weighted_f1": 0.9752963355030724,
+      "train_seconds": 3.5244243144989014,
+      "macro_f1_ci_low": 0.690623484701231,
+      "macro_f1_ci_high": 0.7778307901905638,
+      "macro_f1_bootstrap_std": 0.023295238889676984
+    },
+    {
+      "model": "majority_baseline",
+      "test_accuracy": 0.8022222222222222,
+      "test_macro_f1": 0.29675297986025484,
+      "test_weighted_f1": 0.7141855048636799,
+      "train_seconds": 0.005589485168457031,
+      "macro_f1_ci_low": 0.294503249570659,
+      "macro_f1_ci_high": 0.29901960784313725,
+      "macro_f1_bootstrap_std": 0.0011696590937185236
+    }
+  ]
+}

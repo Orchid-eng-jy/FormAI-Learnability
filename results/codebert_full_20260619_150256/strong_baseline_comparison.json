@@ -1,0 +1,60 @@
+{
+  "experiment": "strong_baseline_full_tfidf_vs_codebert",
+  "protocol": {
+    "max_samples": 0,
+    "record_count": 246549,
+    "split_seed": 42,
+    "split_ratio": "70/15/15 stratified",
+    "feature_mode": "clean (no Vulnerability type)",
+    "codebert_pretrained": "microsoft/codebert-base",
+    "codebert_epochs": 2,
+    "codebert_max_length": 256,
+    "codebert_effective_batch_size": 16,
+    "codebert_fp16": true,
+    "tfidf_source": "C:\\Users\\Orchid\\Desktop\\InnovationProject\\CLI-Agent\\FormAI-dataset-main\\experiments\\results\\full_20260604_132805\\tfidf_logreg_result.json"
+  },
+  "models": [
+    {
+      "model_name": "tfidf_logreg",
+      "max_samples": 0,
+      "record_count": null,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "test_accuracy": 0.9871562609847768,
+      "test_macro_f1": 0.8373152408627619,
+      "test_weighted_f1": 0.9852624767329186,
+      "unknown_recall": 0.3800383877159309,
+      "unknown_f1": 0.5417236662106704,
+      "train_seconds": 74.81135487556458,
+      "device": null,
+      "gpu_name": null
+    },
+    {
+      "model_name": "codebert_finetune",
+      "max_samples": 0,
+      "record_count": 246549,
+      "full_dataset_mode": true,
+      "split_seed": 42,
+      "test_accuracy": 0.9239380255793203,
+      "test_macro_f1": 0.7072352568357282,
+      "test_weighted_f1": 0.9201114598655195,
+      "unknown_recall": 0.2418426103646833,
+      "unknown_f1": 0.35443037974683544,
+      "train_seconds": 5606.5936443805695,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    }
+  ],
+  "macro_f1_delta_tfidf_minus_codebert": 0.1300799840270337,
+  "paired_bootstrap_tfidf_minus_codebert": {
+    "n_bootstrap": 1000,
+    "seed": 42,
+    "model_a_minus_b_mean": 0.13028169003009052,
+    "model_a_minus_b_std": 0.013244896705967868,
+    "ci_low": 0.10514952766426391,
+    "ci_high": 0.15782977232779388,
+    "p_value_two_sided": 0.000999000999000999,
+    "significant_at_0_05": true
+  },
+  "interpretation": "model_a=tfidf_logreg (full 246k), model_b=codebert_finetune (full 246k); paired bootstrap uses confusion-matrix-reconstructed predictions on the shared full test set (n=36983)."
+}

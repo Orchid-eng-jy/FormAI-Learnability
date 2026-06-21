@@ -1,0 +1,83 @@
+{
+  "experiment": "class_weight_sensitivity_unk_upweight",
+  "description": "UNKNOWN weight w in {2,5,10}; VUL and NVUL fixed at 1",
+  "split_seed": 42,
+  "max_samples": 0,
+  "label_order": [
+    "NOT VULNERABLE up to bound k",
+    "UNKNOWN (time out)",
+    "VULNERABLE"
+  ],
+  "default_baseline": {
+    "test_macro_f1": 0.8373152408627619,
+    "vul_recall": 0.9998314796090327,
+    "nvul_recall": 0.9783568904593639,
+    "unknown_recall": 0.3800383877159309
+  },
+  "configs": [
+    {
+      "config": "default",
+      "class_weight": "default (all 1)",
+      "test_macro_f1": 0.8373152408627619,
+      "test_accuracy": 0.9871562609847768,
+      "vul_recall": 0.9998314796090327,
+      "nvul_recall": 0.9783568904593639,
+      "unknown_recall": 0.3800383877159309,
+      "vul_f1": 0.9954530964245566,
+      "nvul_f1": 0.9747689599530586,
+      "unknown_f1": 0.5417236662106704,
+      "train_seconds": 71.63623595237732
+    },
+    {
+      "config": "unk_w2",
+      "class_weight": {
+        "NOT VULNERABLE up to bound k": 1.0,
+        "UNKNOWN (time out)": 2.0,
+        "VULNERABLE": 1.0
+      },
+      "test_macro_f1": 0.8656403209884429,
+      "test_accuracy": 0.9881026417543195,
+      "vul_recall": 0.9996966632962588,
+      "nvul_recall": 0.9758539458186102,
+      "unknown_recall": 0.4875239923224568,
+      "vul_f1": 0.9959538639759582,
+      "nvul_f1": 0.9753513354425722,
+      "unknown_f1": 0.625615763546798,
+      "train_seconds": 71.8768560886383
+    },
+    {
+      "config": "unk_w5",
+      "class_weight": {
+        "NOT VULNERABLE up to bound k": 1.0,
+        "UNKNOWN (time out)": 5.0,
+        "VULNERABLE": 1.0
+      },
+      "test_macro_f1": 0.8734948580869579,
+      "test_accuracy": 0.9875618527431522,
+      "vul_recall": 0.9997640714526458,
+      "nvul_recall": 0.963339222614841,
+      "unknown_recall": 0.6084452975047985,
+      "vul_f1": 0.9966568668626627,
+      "nvul_f1": 0.9715643329126141,
+      "unknown_f1": 0.6522633744855967,
+      "train_seconds": 82.61097359657288
+    },
+    {
+      "config": "unk_w10",
+      "class_weight": {
+        "NOT VULNERABLE up to bound k": 1.0,
+        "UNKNOWN (time out)": 10.0,
+        "VULNERABLE": 1.0
+      },
+      "test_macro_f1": 0.8733579938623744,
+      "test_accuracy": 0.986507314171376,
+      "vul_recall": 0.9995955510616784,
+      "nvul_recall": 0.9502355712603062,
+      "unknown_recall": 0.7140115163147792,
+      "vul_f1": 0.99724277067922,
+      "nvul_f1": 0.9667465548232475,
+      "unknown_f1": 0.656084656084656,
+      "train_seconds": 91.08611512184143
+    }
+  ]
+}

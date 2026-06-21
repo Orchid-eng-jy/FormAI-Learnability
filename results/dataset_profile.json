@@ -1,0 +1,21 @@
+{
+  "record_count": 90000,
+  "max_samples_arg": 90000,
+  "feature_columns": [
+    "Source code",
+    "Function name",
+    "Line",
+    "Error type"
+  ],
+  "label_column": "Vulnerability type",
+  "labels": [
+    "NOT VULNERABLE up to bound k",
+    "UNKNOWN (time out)",
+    "VULNERABLE"
+  ],
+  "class_distribution": {
+    "VULNERABLE": 72205,
+    "NOT VULNERABLE up to bound k": 16527,
+    "UNKNOWN (time out)": 1268
+  }
+}

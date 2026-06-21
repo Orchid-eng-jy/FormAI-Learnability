@@ -1,0 +1,23 @@
+{
+  "record_count": 5000,
+  "max_samples_arg": 5000,
+  "full_dataset_mode": false,
+  "run_tag": "smoke_test",
+  "feature_columns": [
+    "Source code",
+    "Function name",
+    "Line",
+    "Error type"
+  ],
+  "label_column": "Vulnerability type",
+  "labels": [
+    "NOT VULNERABLE up to bound k",
+    "UNKNOWN (time out)",
+    "VULNERABLE"
+  ],
+  "class_distribution": {
+    "VULNERABLE": 4011,
+    "NOT VULNERABLE up to bound k": 918,
+    "UNKNOWN (time out)": 71
+  }
+}

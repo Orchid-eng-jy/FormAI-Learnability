@@ -1,0 +1,779 @@
+{
+  "runs": [
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 1,
+      "lr": 2e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 3938,
+      "train_seconds": 684.4080357551575,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.6120493959382252,
+          "val_accuracy": 0.9015555555555556,
+          "val_unknown_recall": 0.07894736842105263
+        }
+      ],
+      "test": {
+        "accuracy": 0.8992592592592593,
+        "macro_f1": 0.6069073291856799,
+        "weighted_f1": 0.892813373330501,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7473264835395261,
+          "UNKNOWN (time out)": 0.1339712918660287,
+          "VULNERABLE": 0.9394242121514849
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7188382412263009,
+          "UNKNOWN (time out)": 0.07368421052631578,
+          "VULNERABLE": 0.9550364693934078
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.7781659388646288,
+            "recall": 0.7188382412263009,
+            "f1-score": 0.7473264835395261,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.7368421052631579,
+            "recall": 0.07368421052631578,
+            "f1-score": 0.1339712918660287,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.9243141810383344,
+            "recall": 0.9550364693934078,
+            "f1-score": 0.9394242121514849,
+            "support": 10831.0
+          },
+          "accuracy": 0.8992592592592593,
+          "macro avg": {
+            "precision": 0.813107408388707,
+            "recall": 0.5825196403820082,
+            "f1-score": 0.6069073291856799,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.8948385375756751,
+            "recall": 0.8992592592592593,
+            "f1-score": 0.892813373330501,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1782,
+              0,
+              697
+            ],
+            [
+              26,
+              14,
+              150
+            ],
+            [
+              482,
+              5,
+              10344
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 788.8676948547363,
+      "grid_tag": "epoch_sweep"
+    },
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 2,
+      "lr": 2e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 7876,
+      "train_seconds": 1363.649008989334,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.5768499693697866,
+          "val_accuracy": 0.8984444444444445,
+          "val_unknown_recall": 0.021052631578947368
+        },
+        {
+          "epoch": 2,
+          "val_macro_f1": 0.6428013610032112,
+          "val_accuracy": 0.9057037037037037,
+          "val_unknown_recall": 0.1368421052631579
+        }
+      ],
+      "test": {
+        "accuracy": 0.9065925925925926,
+        "macro_f1": 0.6450656348648431,
+        "weighted_f1": 0.9011769788199192,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7661460531869987,
+          "UNKNOWN (time out)": 0.22510822510822512,
+          "VULNERABLE": 0.9439426262993055
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7321500605082695,
+          "UNKNOWN (time out)": 0.1368421052631579,
+          "VULNERABLE": 0.9600221586187794
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.8034528552456839,
+            "recall": 0.7321500605082695,
+            "f1-score": 0.7661460531869987,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.6341463414634146,
+            "recall": 0.1368421052631579,
+            "f1-score": 0.22510822510822512,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.9283928571428571,
+            "recall": 0.9600221586187794,
+            "f1-score": 0.9439426262993055,
+            "support": 10831.0
+          },
+          "accuracy": 0.9065925925925926,
+          "macro avg": {
+            "precision": 0.7886640179506519,
+            "recall": 0.6096714414634022,
+            "f1-score": 0.6450656348648431,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.9013089236108435,
+            "recall": 0.9065925925925926,
+            "f1-score": 0.9011769788199192,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1815,
+              0,
+              664
+            ],
+            [
+              26,
+              26,
+              138
+            ],
+            [
+              418,
+              15,
+              10398
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 1460.9616672992706,
+      "grid_tag": "epoch_sweep"
+    },
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 3,
+      "lr": 2e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 11814,
+      "train_seconds": 1945.960767507553,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.5885942768936727,
+          "val_accuracy": 0.8974074074074074,
+          "val_unknown_recall": 0.04736842105263158
+        },
+        {
+          "epoch": 2,
+          "val_macro_f1": 0.6714760721374043,
+          "val_accuracy": 0.9076296296296297,
+          "val_unknown_recall": 0.21578947368421053
+        },
+        {
+          "epoch": 3,
+          "val_macro_f1": 0.6546183543611502,
+          "val_accuracy": 0.9127407407407407,
+          "val_unknown_recall": 0.14210526315789473
+        }
+      ],
+      "test": {
+        "accuracy": 0.9111111111111111,
+        "macro_f1": 0.6679045285650291,
+        "weighted_f1": 0.9068108590617333,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7808616404308202,
+          "UNKNOWN (time out)": 0.27615062761506276,
+          "VULNERABLE": 0.9467013176492044
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7603872529245663,
+          "UNKNOWN (time out)": 0.1736842105263158,
+          "VULNERABLE": 0.9585449173668175
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.8024691358024691,
+            "recall": 0.7603872529245663,
+            "f1-score": 0.7808616404308202,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.673469387755102,
+            "recall": 0.1736842105263158,
+            "f1-score": 0.27615062761506276,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.935146820392722,
+            "recall": 0.9585449173668175,
+            "f1-score": 0.9467013176492044,
+            "support": 10831.0
+          },
+          "accuracy": 0.9111111111111111,
+          "macro avg": {
+            "precision": 0.8036951146500977,
+            "recall": 0.6308721269392331,
+            "f1-score": 0.6679045285650291,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.9071003987408417,
+            "recall": 0.9111111111111111,
+            "f1-score": 0.9068108590617333,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1885,
+              0,
+              594
+            ],
+            [
+              31,
+              33,
+              126
+            ],
+            [
+              433,
+              16,
+              10382
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 2035.5010695457458,
+      "grid_tag": "epoch_sweep"
+    },
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 4,
+      "lr": 2e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 15752,
+      "train_seconds": 2460.9368834495544,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.5664241654521199,
+          "val_accuracy": 0.898,
+          "val_unknown_recall": 0.005263157894736842
+        },
+        {
+          "epoch": 2,
+          "val_macro_f1": 0.6549843011949391,
+          "val_accuracy": 0.9102962962962963,
+          "val_unknown_recall": 0.14736842105263157
+        },
+        {
+          "epoch": 3,
+          "val_macro_f1": 0.6699513578096529,
+          "val_accuracy": 0.912962962962963,
+          "val_unknown_recall": 0.16842105263157894
+        },
+        {
+          "epoch": 4,
+          "val_macro_f1": 0.6974954361826681,
+          "val_accuracy": 0.9165185185185185,
+          "val_unknown_recall": 0.24736842105263157
+        }
+      ],
+      "test": {
+        "accuracy": 0.9131111111111111,
+        "macro_f1": 0.6960687323015361,
+        "weighted_f1": 0.9103403316247586,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7901740020470829,
+          "UNKNOWN (time out)": 0.35036496350364965,
+          "VULNERABLE": 0.9476672313538758
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7785397337636144,
+          "UNKNOWN (time out)": 0.25263157894736843,
+          "VULNERABLE": 0.9554981072846459
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.802161263507897,
+            "recall": 0.7785397337636144,
+            "f1-score": 0.7901740020470829,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.5714285714285714,
+            "recall": 0.25263157894736843,
+            "f1-score": 0.35036496350364965,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.9399636693914623,
+            "recall": 0.9554981072846459,
+            "f1-score": 0.9476672313538758,
+            "support": 10831.0
+          },
+          "accuracy": 0.9131111111111111,
+          "macro avg": {
+            "precision": 0.7711845014426436,
+            "recall": 0.662223139998543,
+            "f1-score": 0.6960687323015361,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.9094722743693654,
+            "recall": 0.9131111111111111,
+            "f1-score": 0.9103403316247586,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1930,
+              6,
+              543
+            ],
+            [
+              24,
+              48,
+              118
+            ],
+            [
+              452,
+              30,
+              10349
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 2552.361426591873,
+      "grid_tag": "epoch_sweep"
+    },
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 2,
+      "lr": 1e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 7876,
+      "train_seconds": 1223.7060883045197,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.5645877789260808,
+          "val_accuracy": 0.8981481481481481,
+          "val_unknown_recall": 0.005263157894736842
+        },
+        {
+          "epoch": 2,
+          "val_macro_f1": 0.5980869002528156,
+          "val_accuracy": 0.9047407407407407,
+          "val_unknown_recall": 0.04736842105263158
+        }
+      ],
+      "test": {
+        "accuracy": 0.9022222222222223,
+        "macro_f1": 0.6098444318445182,
+        "weighted_f1": 0.8969249293144334,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7628231432088634,
+          "UNKNOWN (time out)": 0.12556053811659193,
+          "VULNERABLE": 0.9411496142080994
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7498991528842275,
+          "UNKNOWN (time out)": 0.07368421052631578,
+          "VULNERABLE": 0.9516203489982458
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.7762004175365345,
+            "recall": 0.7498991528842275,
+            "f1-score": 0.7628231432088634,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.42424242424242425,
+            "recall": 0.07368421052631578,
+            "f1-score": 0.12556053811659193,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.9309067919075145,
+            "recall": 0.9516203489982458,
+            "f1-score": 0.9411496142080994,
+            "support": 10831.0
+          },
+          "accuracy": 0.9022222222222223,
+          "macro avg": {
+            "precision": 0.7104498778954911,
+            "recall": 0.5917345708029297,
+            "f1-score": 0.6098444318445182,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.8953672858392162,
+            "recall": 0.9022222222222223,
+            "f1-score": 0.8969249293144334,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1859,
+              0,
+              620
+            ],
+            [
+              31,
+              14,
+              145
+            ],
+            [
+              505,
+              19,
+              10307
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 1316.2103009223938,
+      "grid_tag": "lr_sweep"
+    },
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 2,
+      "lr": 5e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 7876,
+      "train_seconds": 1237.3513612747192,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.6065210897163672,
+          "val_accuracy": 0.8986666666666666,
+          "val_unknown_recall": 0.07894736842105263
+        },
+        {
+          "epoch": 2,
+          "val_macro_f1": 0.6543806117068541,
+          "val_accuracy": 0.9102962962962963,
+          "val_unknown_recall": 0.14210526315789473
+        }
+      ],
+      "test": {
+        "accuracy": 0.9084444444444445,
+        "macro_f1": 0.6375569449812363,
+        "weighted_f1": 0.9038856176942114,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7793998377939984,
+          "UNKNOWN (time out)": 0.18834080717488788,
+          "VULNERABLE": 0.9449301899748226
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7753126260588947,
+          "UNKNOWN (time out)": 0.11052631578947368,
+          "VULNERABLE": 0.9529129350937124
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.7835303709743172,
+            "recall": 0.7753126260588947,
+            "f1-score": 0.7793998377939984,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.6363636363636364,
+            "recall": 0.11052631578947368,
+            "f1-score": 0.18834080717488788,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.9370800798983112,
+            "recall": 0.9529129350937124,
+            "f1-score": 0.9449301899748226,
+            "support": 10831.0
+          },
+          "accuracy": 0.9084444444444445,
+          "macro avg": {
+            "precision": 0.7856580290787548,
+            "recall": 0.612917292314027,
+            "f1-score": 0.6375569449812363,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.9046514982172617,
+            "recall": 0.9084444444444445,
+            "f1-score": 0.9038856176942114,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1922,
+              0,
+              557
+            ],
+            [
+              33,
+              21,
+              136
+            ],
+            [
+              498,
+              12,
+              10321
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 1329.3210608959198,
+      "grid_tag": "lr_sweep"
+    },
+    {
+      "model_name": "codebert_finetune",
+      "pretrained": "microsoft/codebert-base",
+      "max_samples": 90000,
+      "record_count": 90000,
+      "full_dataset_mode": false,
+      "split_seed": 42,
+      "device": "cuda",
+      "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu_mem_gb": 7.96,
+      "epochs": 2,
+      "lr": 2e-05,
+      "max_length": 256,
+      "batch_size": 16,
+      "eval_batch_size": 32,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 16,
+      "fp16": true,
+      "optimizer_steps": 7876,
+      "train_seconds": 1363.649008989334,
+      "epoch_history": [
+        {
+          "epoch": 1,
+          "val_macro_f1": 0.5768499693697866,
+          "val_accuracy": 0.8984444444444445,
+          "val_unknown_recall": 0.021052631578947368
+        },
+        {
+          "epoch": 2,
+          "val_macro_f1": 0.6428013610032112,
+          "val_accuracy": 0.9057037037037037,
+          "val_unknown_recall": 0.1368421052631579
+        }
+      ],
+      "test": {
+        "accuracy": 0.9065925925925926,
+        "macro_f1": 0.6450656348648431,
+        "weighted_f1": 0.9011769788199192,
+        "per_class_f1": {
+          "NOT VULNERABLE up to bound k": 0.7661460531869987,
+          "UNKNOWN (time out)": 0.22510822510822512,
+          "VULNERABLE": 0.9439426262993055
+        },
+        "per_class_recall": {
+          "NOT VULNERABLE up to bound k": 0.7321500605082695,
+          "UNKNOWN (time out)": 0.1368421052631579,
+          "VULNERABLE": 0.9600221586187794
+        },
+        "classification_report": {
+          "NOT VULNERABLE up to bound k": {
+            "precision": 0.8034528552456839,
+            "recall": 0.7321500605082695,
+            "f1-score": 0.7661460531869987,
+            "support": 2479.0
+          },
+          "UNKNOWN (time out)": {
+            "precision": 0.6341463414634146,
+            "recall": 0.1368421052631579,
+            "f1-score": 0.22510822510822512,
+            "support": 190.0
+          },
+          "VULNERABLE": {
+            "precision": 0.9283928571428571,
+            "recall": 0.9600221586187794,
+            "f1-score": 0.9439426262993055,
+            "support": 10831.0
+          },
+          "accuracy": 0.9065925925925926,
+          "macro avg": {
+            "precision": 0.7886640179506519,
+            "recall": 0.6096714414634022,
+            "f1-score": 0.6450656348648431,
+            "support": 13500.0
+          },
+          "weighted avg": {
+            "precision": 0.9013089236108435,
+            "recall": 0.9065925925925926,
+            "f1-score": 0.9011769788199192,
+            "support": 13500.0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "NOT VULNERABLE up to bound k",
+            "UNKNOWN (time out)",
+            "VULNERABLE"
+          ],
+          "matrix": [
+            [
+              1815,
+              0,
+              664
+            ],
+            [
+              26,
+              26,
+              138
+            ],
+            [
+              418,
+              15,
+              10398
+            ]
+          ]
+        }
+      },
+      "grid_elapsed_seconds": 1460.9616672992706,
+      "grid_tag": "lr_sweep"
+    }
+  ]
+}

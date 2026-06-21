@@ -1,0 +1,92 @@
+{
+  "model_name": "codebert_finetune",
+  "pretrained": "microsoft/codebert-base",
+  "max_samples": 0,
+  "record_count": 246549,
+  "full_dataset_mode": true,
+  "split_seed": 42,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "gpu_mem_gb": 7.96,
+  "epochs": 2,
+  "max_length": 256,
+  "batch_size": 4,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 4,
+  "effective_batch_size": 16,
+  "fp16": true,
+  "optimizer_steps": 21574,
+  "train_seconds": 5606.5936443805695,
+  "test": {
+    "accuracy": 0.9239380255793203,
+    "macro_f1": 0.7072352568357282,
+    "weighted_f1": 0.9201114598655195,
+    "per_class_f1": {
+      "NOT VULNERABLE up to bound k": 0.8126250962278676,
+      "UNKNOWN (time out)": 0.35443037974683544,
+      "VULNERABLE": 0.9546502945324815
+    },
+    "per_class_recall": {
+      "NOT VULNERABLE up to bound k": 0.7770906949352179,
+      "UNKNOWN (time out)": 0.2418426103646833,
+      "VULNERABLE": 0.9695315133131109
+    },
+    "classification_report": {
+      "NOT VULNERABLE up to bound k": {
+        "precision": 0.8515650209745079,
+        "recall": 0.7770906949352179,
+        "f1-score": 0.8126250962278676,
+        "support": 6792.0
+      },
+      "UNKNOWN (time out)": {
+        "precision": 0.6631578947368421,
+        "recall": 0.2418426103646833,
+        "f1-score": 0.35443037974683544,
+        "support": 521.0
+      },
+      "VULNERABLE": {
+        "precision": 0.9402189900310508,
+        "recall": 0.9695315133131109,
+        "f1-score": 0.9546502945324815,
+        "support": 29670.0
+      },
+      "accuracy": 0.9239380255793203,
+      "macro avg": {
+        "precision": 0.8183139685808003,
+        "recall": 0.6628216062043374,
+        "f1-score": 0.7072352568357282,
+        "support": 36983.0
+      },
+      "weighted avg": {
+        "precision": 0.9200344028293548,
+        "recall": 0.9239380255793203,
+        "f1-score": 0.9201114598655195,
+        "support": 36983.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "NOT VULNERABLE up to bound k",
+        "UNKNOWN (time out)",
+        "VULNERABLE"
+      ],
+      "matrix": [
+        [
+          5278,
+          14,
+          1500
+        ],
+        [
+          66,
+          126,
+          329
+        ],
+        [
+          854,
+          50,
+          28766
+        ]
+      ]
+    }
+  }
+}

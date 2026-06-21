@@ -1,0 +1,8 @@
+{
+  "train_size": 21000,
+  "val_size": 4500,
+  "test_size": 4500,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15
+}

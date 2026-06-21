@@ -1,0 +1,24 @@
+{
+  "record_count": 246549,
+  "max_samples_arg": 0,
+  "full_dataset_mode": true,
+  "run_tag": "full_20260604_132805",
+  "feature_mode": "clean",
+  "feature_columns": [
+    "Source code",
+    "Function name",
+    "Line",
+    "Error type"
+  ],
+  "label_column": "Vulnerability type",
+  "labels": [
+    "NOT VULNERABLE up to bound k",
+    "UNKNOWN (time out)",
+    "VULNERABLE"
+  ],
+  "class_distribution": {
+    "VULNERABLE": 197800,
+    "NOT VULNERABLE up to bound k": 45275,
+    "UNKNOWN (time out)": 3474
+  }
+}

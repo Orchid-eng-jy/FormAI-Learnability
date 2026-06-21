@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "model": "tfidf_logreg",
+      "test_accuracy": 0.9874814814814815,
+      "test_macro_f1": 0.8722746162643426,
+      "test_weighted_f1": 0.9861635834085385,
+      "train_seconds": 25.485994338989258
+    },
+    {
+      "model": "hashing_sgd",
+      "test_accuracy": 0.9827407407407407,
+      "test_macro_f1": 0.763951033025001,
+      "test_weighted_f1": 0.9789496907624257,
+      "train_seconds": 17.614370346069336
+    },
+    {
+      "model": "majority_baseline",
+      "test_accuracy": 0.8022962962962963,
+      "test_macro_f1": 0.2967681832504487,
+      "test_weighted_f1": 0.7142880428412465,
+      "train_seconds": 0.03186607360839844
+    }
+  ]
+}

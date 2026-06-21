@@ -1,0 +1,104 @@
+{
+  "clean": {
+    "feature_mode": "clean",
+    "accuracy": 0.9746666666666667,
+    "macro_f1": 0.7670310258007259,
+    "bootstrap": {
+      "n_bootstrap": 1000,
+      "seed": 42,
+      "macro_f1_mean": 0.765847666268621,
+      "macro_f1_std": 0.023848941258726646,
+      "macro_f1_ci_low": 0.7178371146496878,
+      "macro_f1_ci_high": 0.8096790326821537,
+      "accuracy_mean": 0.9746768888888888,
+      "accuracy_std": 0.002277359137680158,
+      "accuracy_ci_low": 0.9702222222222222,
+      "accuracy_ci_high": 0.9791111111111112
+    }
+  },
+  "leak": {
+    "model": "tfidf_logreg",
+    "feature_mode": "leak",
+    "train_seconds": 7.449615955352783,
+    "test": {
+      "accuracy": 0.9826666666666667,
+      "macro_f1": 0.7971158614069443,
+      "weighted_f1": 0.9797413488125466,
+      "per_class_f1": {
+        "NOT VULNERABLE up to bound k": 0.9760882893930104,
+        "UNKNOWN (time out)": 0.425,
+        "VULNERABLE": 0.9902592948278227
+      },
+      "classification_report": {
+        "NOT VULNERABLE up to bound k": {
+          "precision": 0.9900497512437811,
+          "recall": 0.9625151148730351,
+          "f1-score": 0.9760882893930104,
+          "support": 827.0
+        },
+        "UNKNOWN (time out)": {
+          "precision": 1.0,
+          "recall": 0.2698412698412698,
+          "f1-score": 0.425,
+          "support": 63.0
+        },
+        "VULNERABLE": {
+          "precision": 0.9809730905137266,
+          "recall": 0.9997229916897507,
+          "f1-score": 0.9902592948278227,
+          "support": 3610.0
+        },
+        "accuracy": 0.9826666666666667,
+        "macro avg": {
+          "precision": 0.9903409472525025,
+          "recall": 0.7440264588013519,
+          "f1-score": 0.7971158614069443,
+          "support": 4500.0
+        },
+        "weighted avg": {
+          "precision": 0.9829075557851468,
+          "recall": 0.9826666666666667,
+          "f1-score": 0.9797413488125466,
+          "support": 4500.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "NOT VULNERABLE up to bound k",
+          "UNKNOWN (time out)",
+          "VULNERABLE"
+        ],
+        "matrix": [
+          [
+            796,
+            0,
+            31
+          ],
+          [
+            7,
+            17,
+            39
+          ],
+          [
+            1,
+            0,
+            3609
+          ]
+        ]
+      },
+      "bootstrap": {
+        "n_bootstrap": 1000,
+        "seed": 42,
+        "macro_f1_mean": 0.7963244125987617,
+        "macro_f1_std": 0.023871631093501555,
+        "macro_f1_ci_low": 0.7483609074088876,
+        "macro_f1_ci_high": 0.8429099885641524,
+        "accuracy_mean": 0.9827037777777777,
+        "accuracy_std": 0.0019333219795324371,
+        "accuracy_ci_low": 0.9791111111111112,
+        "accuracy_ci_high": 0.9866666666666667
+      }
+    }
+  },
+  "macro_f1_delta": 0.03008483560621844
+}

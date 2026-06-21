@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "timestamp_utc": "2026-06-03T04:47:51.202179+00:00",
+      "stage": "setup",
+      "detail": "Python=3.13.11, Platform=Windows-11-10.0.26200-SP0"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:51.202229+00:00",
+      "stage": "load_data",
+      "detail": "Reading dataset from C:\\Users\\Orchid\\Desktop\\InnovationProject\\CLI-Agent\\FormAI-dataset-main\\FormAI_dataset_classification-V1\\FormAI_dataset.csv"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:54.154543+00:00",
+      "stage": "sample",
+      "detail": "Applying stratified sample: max_samples=90000"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:55.539395+00:00",
+      "stage": "data_profile",
+      "detail": "records=90000, labels=['NOT VULNERABLE up to bound k', 'UNKNOWN (time out)', 'VULNERABLE']"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:55.613365+00:00",
+      "stage": "split",
+      "detail": "{\"train_size\": 63000, \"val_size\": 13500, \"test_size\": 13500, \"train_ratio\": 0.7, \"val_ratio\": 0.15, \"test_ratio\": 0.15}"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:55.613460+00:00",
+      "stage": "train_start",
+      "detail": "majority_baseline"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:55.645338+00:00",
+      "stage": "eval_start",
+      "detail": "majority_baseline"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:56.055559+00:00",
+      "stage": "eval_done",
+      "detail": "majority_baseline test_acc=0.8023 macro_f1=0.2968"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:47:56.055580+00:00",
+      "stage": "train_start",
+      "detail": "tfidf_logreg"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:48:21.541584+00:00",
+      "stage": "eval_start",
+      "detail": "tfidf_logreg"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:48:28.950257+00:00",
+      "stage": "eval_done",
+      "detail": "tfidf_logreg test_acc=0.9875 macro_f1=0.8723"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:48:28.950290+00:00",
+      "stage": "train_start",
+      "detail": "hashing_sgd"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:48:46.564670+00:00",
+      "stage": "eval_start",
+      "detail": "hashing_sgd"
+    },
+    {
+      "timestamp_utc": "2026-06-03T04:48:54.185318+00:00",
+      "stage": "eval_done",
+      "detail": "hashing_sgd test_acc=0.9827 macro_f1=0.7640"
+    }
+  ]
+}

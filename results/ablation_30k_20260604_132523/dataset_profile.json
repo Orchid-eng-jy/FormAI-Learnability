@@ -1,0 +1,24 @@
+{
+  "record_count": 30000,
+  "max_samples_arg": 30000,
+  "full_dataset_mode": false,
+  "run_tag": "ablation_30k_20260604_132523",
+  "feature_mode": "clean",
+  "feature_columns": [
+    "Source code",
+    "Function name",
+    "Line",
+    "Error type"
+  ],
+  "label_column": "Vulnerability type",
+  "labels": [
+    "NOT VULNERABLE up to bound k",
+    "UNKNOWN (time out)",
+    "VULNERABLE"
+  ],
+  "class_distribution": {
+    "VULNERABLE": 24068,
+    "NOT VULNERABLE up to bound k": 5509,
+    "UNKNOWN (time out)": 423
+  }
+}

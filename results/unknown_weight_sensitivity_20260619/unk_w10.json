@@ -1,0 +1,86 @@
+{
+  "config": "unk_w10",
+  "class_weight": {
+    "NOT VULNERABLE up to bound k": 1.0,
+    "UNKNOWN (time out)": 10.0,
+    "VULNERABLE": 1.0
+  },
+  "accuracy": 0.986507314171376,
+  "macro_f1": 0.8733579938623744,
+  "weighted_f1": 0.9868359979512765,
+  "per_class_f1": {
+    "NOT VULNERABLE up to bound k": 0.9667465548232475,
+    "UNKNOWN (time out)": 0.656084656084656,
+    "VULNERABLE": 0.99724277067922
+  },
+  "per_class_recall": {
+    "NOT VULNERABLE up to bound k": 0.9502355712603062,
+    "UNKNOWN (time out)": 0.7140115163147792,
+    "VULNERABLE": 0.9995955510616784
+  },
+  "classification_report": {
+    "NOT VULNERABLE up to bound k": {
+      "precision": 0.9838414634146342,
+      "recall": 0.9502355712603062,
+      "f1-score": 0.9667465548232475,
+      "support": 6792.0
+    },
+    "UNKNOWN (time out)": {
+      "precision": 0.6068515497553018,
+      "recall": 0.7140115163147792,
+      "f1-score": 0.656084656084656,
+      "support": 521.0
+    },
+    "VULNERABLE": {
+      "precision": 0.9949010399194901,
+      "recall": 0.9995955510616784,
+      "f1-score": 0.99724277067922,
+      "support": 29670.0
+    },
+    "accuracy": 0.986507314171376,
+    "macro avg": {
+      "precision": 0.861864684363142,
+      "recall": 0.8879475462122546,
+      "f1-score": 0.8733579938623744,
+      "support": 36983.0
+    },
+    "weighted avg": {
+      "precision": 0.9874032591013703,
+      "recall": 0.986507314171376,
+      "f1-score": 0.9868359979512765,
+      "support": 36983.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "NOT VULNERABLE up to bound k",
+      "UNKNOWN (time out)",
+      "VULNERABLE"
+    ],
+    "matrix": [
+      [
+        6454,
+        233,
+        105
+      ],
+      [
+        102,
+        372,
+        47
+      ],
+      [
+        4,
+        8,
+        29658
+      ]
+    ]
+  },
+  "bootstrap": {
+    "n_bootstrap": 1000,
+    "seed": 42,
+    "macro_f1_mean": 0.873171794158129,
+    "macro_f1_std": 0.0057054373871555306,
+    "macro_f1_ci_low": 0.8622614487123158,
+    "macro_f1_ci_high": 0.8850471821699304
+  }
+}

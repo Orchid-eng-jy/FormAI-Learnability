@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "esbmc_source": "ESBMC v8.3 release-windows-latest.zip",
+    "verified_count": 3474,
+    "workers": 4,
+    "elapsed_seconds": 94.30442547798157,
+    "test_unknown_total": 521,
+    "overall_unknown_recall": 0.3800383877159309
+  },
+  "distribution": [
+    {
+      "reason": "timeout",
+      "count": 3474,
+      "ratio": 1.0
+    }
+  ],
+  "recall_by_reason_on_test": [
+    {
+      "reason": "timeout",
+      "support_on_test": 521,
+      "unknown_recall": 0.3800383877159309,
+      "true_positives": 198
+    }
+  ],
+  "protocol": {
+    "esbmc_args": "esbmc FILE.c --overflow --memory-leak-check --timeout 30 --unwind 1 --multi-property --no-unwinding-assertions",
+    "note": "FormAI-v1 原协议近似；ESBMC 版本为 v8.3（公开 CSV 无子类型字段）"
+  }
+}

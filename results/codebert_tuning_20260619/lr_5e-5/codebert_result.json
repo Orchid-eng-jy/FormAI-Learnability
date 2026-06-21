@@ -1,0 +1,108 @@
+{
+  "model_name": "codebert_finetune",
+  "pretrained": "microsoft/codebert-base",
+  "max_samples": 90000,
+  "record_count": 90000,
+  "full_dataset_mode": false,
+  "split_seed": 42,
+  "device": "cuda",
+  "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "gpu_mem_gb": 7.96,
+  "epochs": 2,
+  "lr": 5e-05,
+  "max_length": 256,
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "gradient_accumulation_steps": 1,
+  "effective_batch_size": 16,
+  "fp16": true,
+  "optimizer_steps": 7876,
+  "train_seconds": 1237.3513612747192,
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "val_macro_f1": 0.6065210897163672,
+      "val_accuracy": 0.8986666666666666,
+      "val_unknown_recall": 0.07894736842105263
+    },
+    {
+      "epoch": 2,
+      "val_macro_f1": 0.6543806117068541,
+      "val_accuracy": 0.9102962962962963,
+      "val_unknown_recall": 0.14210526315789473
+    }
+  ],
+  "test": {
+    "accuracy": 0.9084444444444445,
+    "macro_f1": 0.6375569449812363,
+    "weighted_f1": 0.9038856176942114,
+    "per_class_f1": {
+      "NOT VULNERABLE up to bound k": 0.7793998377939984,
+      "UNKNOWN (time out)": 0.18834080717488788,
+      "VULNERABLE": 0.9449301899748226
+    },
+    "per_class_recall": {
+      "NOT VULNERABLE up to bound k": 0.7753126260588947,
+      "UNKNOWN (time out)": 0.11052631578947368,
+      "VULNERABLE": 0.9529129350937124
+    },
+    "classification_report": {
+      "NOT VULNERABLE up to bound k": {
+        "precision": 0.7835303709743172,
+        "recall": 0.7753126260588947,
+        "f1-score": 0.7793998377939984,
+        "support": 2479.0
+      },
+      "UNKNOWN (time out)": {
+        "precision": 0.6363636363636364,
+        "recall": 0.11052631578947368,
+        "f1-score": 0.18834080717488788,
+        "support": 190.0
+      },
+      "VULNERABLE": {
+        "precision": 0.9370800798983112,
+        "recall": 0.9529129350937124,
+        "f1-score": 0.9449301899748226,
+        "support": 10831.0
+      },
+      "accuracy": 0.9084444444444445,
+      "macro avg": {
+        "precision": 0.7856580290787548,
+        "recall": 0.612917292314027,
+        "f1-score": 0.6375569449812363,
+        "support": 13500.0
+      },
+      "weighted avg": {
+        "precision": 0.9046514982172617,
+        "recall": 0.9084444444444445,
+        "f1-score": 0.9038856176942114,
+        "support": 13500.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "NOT VULNERABLE up to bound k",
+        "UNKNOWN (time out)",
+        "VULNERABLE"
+      ],
+      "matrix": [
+        [
+          1922,
+          0,
+          557
+        ],
+        [
+          33,
+          21,
+          136
+        ],
+        [
+          498,
+          12,
+          10321
+        ]
+      ]
+    }
+  },
+  "grid_elapsed_seconds": 1329.3210608959198
+}

@@ -1,0 +1,89 @@
+{
+  "events": [
+    {
+      "timestamp_utc": "2026-06-04T05:28:07.555372+00:00",
+      "stage": "setup",
+      "detail": "Python=3.13.11, Platform=Windows-11-10.0.26200-SP0"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:07.555464+00:00",
+      "stage": "output",
+      "detail": "Writing artifacts to C:\\Users\\Orchid\\Desktop\\InnovationProject\\CLI-Agent\\FormAI-dataset-main\\experiments\\results\\full_20260604_132805"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:07.555570+00:00",
+      "stage": "load_data",
+      "detail": "Reading dataset from C:\\Users\\Orchid\\Desktop\\InnovationProject\\CLI-Agent\\FormAI-dataset-main\\FormAI_dataset_classification-V1\\FormAI_dataset.csv"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:12.646300+00:00",
+      "stage": "data_profile",
+      "detail": "records=246549, labels=['NOT VULNERABLE up to bound k', 'UNKNOWN (time out)', 'VULNERABLE']"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:12.797192+00:00",
+      "stage": "split",
+      "detail": "{\"train_size\": 172584, \"val_size\": 36982, \"test_size\": 36983, \"train_ratio\": 0.6999987832033389, \"val_ratio\": 0.14999858040389538, \"test_ratio\": 0.15000263639276573}"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:12.797392+00:00",
+      "stage": "train_start",
+      "detail": "majority_baseline"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:12.853685+00:00",
+      "stage": "eval_start",
+      "detail": "majority_baseline"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:16.565080+00:00",
+      "stage": "eval_done",
+      "detail": "majority_baseline test_acc=0.8023 macro_f1=0.2968"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:28:16.565183+00:00",
+      "stage": "train_start",
+      "detail": "tfidf_logreg"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:29:31.376634+00:00",
+      "stage": "eval_start",
+      "detail": "tfidf_logreg"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:29:59.986969+00:00",
+      "stage": "eval_done",
+      "detail": "tfidf_logreg test_acc=0.9872 macro_f1=0.8373"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:29:59.987077+00:00",
+      "stage": "train_start",
+      "detail": "hashing_sgd"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:30:48.642702+00:00",
+      "stage": "eval_start",
+      "detail": "hashing_sgd"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:31:13.909860+00:00",
+      "stage": "eval_done",
+      "detail": "hashing_sgd test_acc=0.9786 macro_f1=0.7279"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:31:13.915971+00:00",
+      "stage": "leakage_ablation_start",
+      "detail": "tfidf_logreg leak vs clean on same split"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:31:16.313676+00:00",
+      "stage": "leakage_ablation_train",
+      "detail": "tfidf_logreg + VULN_TYPE field"
+    },
+    {
+      "timestamp_utc": "2026-06-04T05:32:48.168491+00:00",
+      "stage": "leakage_ablation_done",
+      "detail": "clean_macro_f1=0.8373 leak_macro_f1=0.9323 delta=0.0950"
+    }
+  ]
+}
